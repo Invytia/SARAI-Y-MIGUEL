@@ -128,6 +128,16 @@ section:not(.dk):not(.dress){background:var(--paper),rgba(253,248,243,.93)}
 .card{border-radius:22px}
 input,select,textarea{font-size:1.3rem}
 footer{font-size:.8rem}
+/* v4: ajuste a pantalla */
+body{font-size:clamp(1.22rem,5.4vw,1.5rem)}
+.formal{font-size:min(14vw,4.4rem);white-space:nowrap;letter-spacing:.04em}
+h2{font-size:clamp(2.4rem,12vw,3.8rem);overflow-wrap:normal}
+h3{font-size:clamp(1.45rem,6.8vw,1.9rem)}
+.s{font-size:clamp(.72rem,3.4vw,.86rem)}
+.btn{max-width:100%;font-size:clamp(.72rem,3.3vw,.82rem)}
+.clabe{font-size:min(4.8vw,1.45rem);white-space:nowrap}
+.count b{font-size:min(9vw,2.5rem)}
+@media(max-width:360px){section{margin:20px 8px;padding:48px 14px}.dress{padding:18px 12px}.count{gap:5px}.count .s{font-size:.56rem;letter-spacing:.03em}}
 @media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}.open .letter{z-index:5}.rv,.names span{opacity:1;transform:none;filter:none}#fx{display:none}}
 </style>
 </head>
